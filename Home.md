@@ -4,4 +4,8 @@ Welcome to the boxx wiki!
 
 - [ ] Clean boxx's ipynb make TOC then save
 - [ ] Copy to boxx-ipynb and run half cells
-- [ ] Click binder for boxx-ipynb and binder for boxx-ipynb
+- [ ] Click [binder for boxx-ipynb](https://mybinder.org/v2/gh/DIYer22/boxx-ipynb/master?filepath=tutorial_for_boxx.ipynb) and [binder for boxx](https://mybinder.org/v2/gh/DIYer22/boxx/master?filepath=tutorial_for_boxx.ipynb) to build Docker Image
+
+
+- [ ] Upload to PyPI and Increase Version
+- [ ] push to GitHub
